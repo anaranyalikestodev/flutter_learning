@@ -36,11 +36,11 @@ class GraphEdge{
 }
 
 //Full graph with all nodes and edges
-class TrasnportGraph{
+class TransportGraph{
   final List<GraphNode> nodes;
   final List<GraphEdge> edges;
 
-  const TrasnportGraph({
+  const TransportGraph({
     required this.nodes,
     required this.edges,
   });
